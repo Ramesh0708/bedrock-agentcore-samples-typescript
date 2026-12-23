@@ -10,4 +10,5 @@ Focused samples, each showing one Amazon Bedrock AgentCore capability with the T
 | ----------------------- | ------------------------------------------------------------------------------------- |
 | [runtime](./runtime/)   | Hosting an agent on AgentCore Runtime: streaming, WebSockets and long-running tasks   |
 | [identity](./identity/) | Authenticating callers with a JWT, and letting an agent call external APIs with OAuth |
+| [memory](./memory/)     | Remembering facts about a user across sessions with AgentCore Memory                  |
 | [tools](./tools/)       | Giving an agent a secure Code Interpreter sandbox and a cloud Browser                 |

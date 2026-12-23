@@ -152,6 +152,8 @@ the conversation.
 │   ├── identity/                     # AgentCore Identity samples
 │   │   ├── inbound-auth/             # Authenticate callers
 │   │   └── outbound-auth/            # Access external services
+│   ├── memory/                       # AgentCore Memory samples
+│   │   └── strands/                  # Long-term memory with Strands
 │   └── tools/                        # AgentCore Tools samples
 │       ├── code-interpreter/         # Secure code execution
 │       └── browser/                  # Web automation
